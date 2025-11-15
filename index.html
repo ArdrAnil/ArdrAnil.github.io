@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ardra Anil | Portfolio</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+    body{background:#0d0d0d;color:#eaeaea;overflow-x:hidden;}
+
+    header{
+      position:fixed;top:0;left:0;right:0;
+      background:rgba(15,15,15,0.9);
+      border-bottom:1px solid rgba(255,255,255,0.05);
+      padding:15px 50px;z-index:1000;
+      display:flex;justify-content:space-between;align-items:center;
+      backdrop-filter:blur(8px);
+    }
+    nav a{color:#cfcfcf;margin-left:25px;text-decoration:none;transition:.3s;font-weight:500;}
+    nav a:hover{color:#fff;}
+
+    .section-box{
+      background:#161616;
+      padding:40px;
+      border-radius:20px;
+      border:1px solid #222;
+      box-shadow:0 0 20px rgba(0,0,0,0.5);
+      margin-top:140px;
+      transition:.5s;
+    }
+    .section-box:hover{transform:scale(1.02);box-shadow:0 0 35px rgba(255,255,255,0.08);}
+
+    h2{font-size:2.2em;margin-bottom:10px;color:#fff;}
+    p{line-height:1.7;color:#bdbdbd;margin-top:10px;}
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:30px;margin-top:30px;
+    }
+
+    .card{
+      background:#1c1c1c;
+      padding:25px;border-radius:16px;
+      border:1px solid #2a2a2a;
+      transition:.3s;box-shadow:0 0 10px rgba(0,0,0,0.4);
+    }
+    .card:hover{transform:translateY(-8px);box-shadow:0 0 25px rgba(255,255,255,0.07);}
+
+    .icon-large{font-size:3rem;color:#888;margin-bottom:15px;transition:.3s;}
+    .card:hover .icon-large{color:#fff;transform:scale(1.1);}
+
+    footer{margin-top:80px;text-align:center;padding:30px;color:#777;font-size:.9em;}
+  </style>
+  <style>
+    /* Animated background shapes */
+    .bg-shape{
+      position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;overflow:hidden;
+    }
+    .circle{
+      position:absolute;width:200px;height:200px;border-radius:50%;
+      background:rgba(255,255,255,0.05);
+      animation: floatAnim 12s infinite ease-in-out;
+      filter:blur(40px);
+    }
+    @keyframes floatAnim{
+      0%{transform:translateY(0) scale(1);} 
+      50%{transform:translateY(-80px) scale(1.2);} 
+      100%{transform:translateY(0) scale(1);} 
+    }
+
+    /* Floating glowing borders */
+    .glow{
+      border:1px solid rgba(255,255,255,0.06);
+      box-shadow:0 0 15px rgba(255,255,255,0.05), inset 0 0 10px rgba(255,255,255,0.03);
+      transition:.4s;
+    }
+    .glow:hover{
+      box-shadow:0 0 20px rgba(255,255,255,0.15), inset 0 0 15px rgba(255,255,255,0.1);
+      transform:translateY(-5px);
+    }
+
+    /* Hero typewriter effect */
+    .typewriter{
+      font-size:1.4em;color:#fff;margin-top:10px;
+      overflow:hidden;border-right:3px solid #fff;
+      white-space:nowrap;width:0;animation:typing 4s steps(40,end) forwards, blink .7s infinite;
+    }
+    @keyframes typing{from{width:0;} to{width:100%;}}
+    @keyframes blink{50%{border-color:transparent;}}
+
+    /* Project gallery zoom */
+    .project-gallery{
+      display:grid;grid-template-columns:repeat(auto-fit, minmax(250px,1fr));gap:25px;margin-top:25px;
+    }
+    .gallery-item{
+      background:#1a1a1a;border-radius:14px;padding:15px;overflow:hidden;
+      transition:.4s;cursor:pointer;
+    }
+    .gallery-item img{
+      width:100%;border-radius:10px;transition:.4s;
+    }
+    .gallery-item:hover img{transform:scale(1.08);}    
+
+    /* Extra icon animations */
+    .icon-animated{transition:.4s;font-size:3rem;color:#888;}
+    .icon-animated:hover{transform:rotate(10deg) scale(1.2);color:#fff;}
+  </style>
+</head>
+
+<body>
+<header>
+  <h1>ARDRA ANILKUMAR</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="section-box">
+  <div style="display:flex;gap:30px;align-items:center;flex-wrap:wrap;">
+    <div style="flex:1;min-width:260px;">
+      <h2>Welcome!</h2>
+      <p>Hello! I'm <strong>Ardra Anil</strong>, a passionate BCA student at Amrita Vishwa Vidyapeetham. I explore AI, Cybersecurity, and Web/App Development.</p>
+      <p>I love creating intelligent, meaningful digital experiences.</p>
+      <p class="typewriter">I love to build — Creative interfaces · Intelligent systems · Secure apps</p>
+      <a class="btn" href="#projects" style="display:inline-block;margin-top:16px;padding:10px 18px;background:#222;border-radius:8px;color:#fff;text-decoration:none;">See Projects</a>
+    </div>
+
+    
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Robot waving animation */
+  .robot-wrapper svg { max-width:100%; height:auto; }
+  .arm-rotate { transform-origin: 6px 10px; animation: wave 2s ease-in-out infinite; }
+  @keyframes wave { 0% { transform: rotate(0deg); } 25% { transform: rotate(-25deg); } 50% { transform: rotate(8deg); } 75% { transform: rotate(-10deg); } 100% { transform: rotate(0deg); } }
+
+  /* reduce motion on hover to stop wave if user prefers */
+  .robot-wrapper:hover .arm-rotate { animation-play-state: paused; }
+
+  /* small responsive tweak */
+  @media (max-width:700px) { .robot-wrapper { width:220px; } }
+</style>
+
+<section class="section-box" id="about">
+  <h2>About Me</h2>
+  <p>I am a curious and dedicated learner who enjoys exploring how technology can make life easier, smarter, and more meaningful. Beyond coding, I love understanding how systems think, how users interact with digital experiences, and how intelligence can be built into everyday applications. I am passionate about blending creativity with logic, designing solutions that are both visually appealing and technically strong. I aim to work on projects that challenge my abilities, help me grow, and allow me to contribute to impactful innovations in AI, cybersecurity, and modern web development.</p>
+  <div class="grid">
+    <div class="card">
+      <i class="fas fa-brain icon-large"></i>
+      <p>Deep interest in Artificial Intelligence and cognitive systems.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-shield-halved icon-large"></i>
+      <p>Learning Cybersecurity fundamentals and secure system design.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-laptop-code icon-large"></i>
+      <p>Love building web apps and exploring creative UI/UX ideas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-box" id="projects">
+  <h2>Featured Project</h2>
+  <div class="card">
+    <i class="fas fa-robot icon-large"></i>
+    <h3 style="color:#fff;">Pro‑Bot — Live Classroom AI Feedback System</h3>
+    <p>AI-powered real‑time classroom engagement system using Python, Flask, OpenCV & Mediapipe. Detects emotions & attention to help improve teaching effectiveness.</p>
+  </div>
+</section>
+
+<section class="section-box" id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><strong>Programming:</strong><br>Python, Java, C, C++</div>
+    <div class="card"><strong>Web Dev:</strong><br>HTML, CSS, JavaScript</div>
+    <div class="card"><strong>AI Concepts:</strong><br>AI Basics, Computer Vision</div>
+    <div class="card"><strong>Tools:</strong><br>Flask, OpenCV, Mediapipe</div>
+    <div class="card"><strong>Soft Skills:</strong><br>Teamwork, Communication</div>
+  </div>
+</section>
+
+<section class="section-box" id="contact">
+  <h2>Contact</h2>
+  <p>📞 <strong>Phone:</strong> +91 8921882283</p>
+  <p>📧 <strong>Email:</strong> anilardrarukkuz@gmail.com</p>
+  <p>📍 <strong>Location:</strong> N. Paravoor, Ernakulam</p>
+  <p>🔗 <strong>LinkedIn:</strong> linkedin.com/in/ardra-anilkumar-008972378</p>
+</section>
+
+<footer>
+  © 2025 Ardra Anil — Designed with passion for AI & Creativity
+</footer>
+
+</body>
+</html>
